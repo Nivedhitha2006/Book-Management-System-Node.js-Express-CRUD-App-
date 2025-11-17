@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>📚 Book Management System</h1>
+
+<form id="bookForm">
+  <div class="grid">
+    <input placeholder="Book ID" name="bookId" required>
+    <input placeholder="Book Name" name="bookName" required>
+    <input placeholder="Author" name="author" required>
+    <input type="date" name="publishDate" required>
+    <input placeholder="Student Name" name="studentName" required>
+    <input type="date" name="issueDate" required>
+    <input type="date" name="renewalDate" required>
+    <input type="date" name="dueDate" required>
+    <input placeholder="Due Amount" name="dueAmount" required>
+    <select name="status">
+      <option>Paid</option>
+      <option>Not Paid</option>
+    </select>
+  </div>
+  <button type="submit" class="btn">Add Book</button>
+</form>
+
+<table id="bookTable">
+<thead>
+<tr>
+<th>Book ID</th>
+<th>Name</th>
+<th>Author</th>
+<th>Publishing Date</th>
+<th>Student</th>
+<th>Issue</th>
+<th>Renewal</th>
+<th>Due</th>
+<th>Amount</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* FIXED TYPO → body instead of ody */
+body{
+  background:#1a0f24;
+  color:white;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+
+/* Container */
+.container{
+  width:90%;
+  max-width:1200px;
+  padding:20px;
+}
+
+/* Heading */
+h1{ 
+  text-align:center; 
+  color:#d8b4fe; 
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+/* Grid Form Layout */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+input, select{
+  padding:12px;
+  border-radius:8px;
+  border:2px solid #b794f4;
+  background:#2a1740; 
+  color:white;
+  outline:none;
+  transition:0.2s;
+}
+
+/* Glow on focus */
+input:focus, select:focus{
+  border-color:#d8b4fe;
+  box-shadow:0 0 10px #d8b4fe80;
+}
+
+/* Main Button */
+.btn{
+  margin-top:15px;
+  padding:12px 20px;
+  background:#9f7aea;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+.btn:hover{ 
+  background:#d8b4fe; 
+  transform:scale(1.05);
+}
+
+/* Table */
+table{
+  width:100%;
+  margin-top:25px;
+  border-collapse:collapse;
+  background:#2a1740;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+/* Table Head */
+th{
+  background:#3b2057;
+  color:#e9d8fd;
+  font-weight:bold;
+}
+
+/* Table Cells */
+th, td{
+  padding:12px;
+  border-bottom:1px solid #4c2a6e;
+}
+
+/* Hover row glow */
+tr:hover{
+  background:#3d2457;
+}
+
+/* Action Buttons */
+.actions button{
+  margin-right:5px;
+  padding:6px 12px;
+  background:#9f7aea;
+  border:none;
+  color:white;
+  font-size:14px;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.3s;
+}
+.actions button:hover{
+  background:#d8b4fe;
+  transform:scale(1.05);
+}
+
